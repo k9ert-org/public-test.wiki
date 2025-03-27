@@ -1,1 +1,1 @@
-hi, this is a hirarchic wiki test
+hi, this is a hirarchic wiki test. Does it work?
